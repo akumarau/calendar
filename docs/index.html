@@ -1,28 +1,93 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Asterward Calendar Feeds</title>
+  <title>Sydney calendar feeds</title>
+  <meta name="description" content="Free calendar feeds for Sydney: Milky Way nights, full moon alignments and Sydney Motorsport Park events.">
+  <meta property="og:title" content="Sydney calendar feeds">
+  <meta property="og:description" content="Milky Way nights, full moon alignments and Sydney Motorsport Park events, for Outlook, Apple and Google Calendar.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akumarau.github.io/calendar/">
+  <meta property="og:image" content="https://akumarau.github.io/calendar/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="The Milky Way and a full moon over a Sydney style coast, with a race track in front.">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
-    li { margin-bottom: 0.75rem; }
-    code { font-size: 0.9em; }
+    :root { color-scheme: light dark; --bg:#fff; --fg:#1b2030; --mut:#565d70; --card:#f5f6fa; --line:#dcdfe8; --acc:#4a3fa8; --on:#fff; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0b0f1c; --fg:#eceef6; --mut:#a5abc0; --card:#141a2b; --line:#2a3148; --acc:#c4bbff; --on:#141a2b; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:1rem/1.55 system-ui, sans-serif; }
+    main { max-width:60rem; margin:0 auto; padding:1rem 1rem 3rem; }
+    .banner { display:block; width:100%; height:auto; border-radius:12px; }
+    h1 { font-size:1.75rem; line-height:1.2; margin:1.5rem 0 .5rem; }
+    h2 { font-size:1.25rem; margin:2.25rem 0 .75rem; }
+    h3 { font-size:1.1rem; margin:0 0 .25rem; }
+    p { margin:.25rem 0 .75rem; }
+    a { color:var(--acc); }
+    .feeds { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; margin-top:1.25rem; }
+    .feed { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.1rem; display:flex; flex-direction:column; }
+    .feed p { color:var(--mut); }
+    .feed code { font-size:.8rem; overflow-wrap:anywhere; margin-bottom:.9rem; user-select:all; }
+    .act { margin-top:auto; display:flex; flex-wrap:wrap; gap:.5rem; }
+    .act a, .act button { font:600 .9rem/1 system-ui, sans-serif; padding:.8rem .9rem; border-radius:8px; border:1px solid var(--acc); text-decoration:none; background:transparent; color:var(--acc); cursor:pointer; }
+    .act button { background:var(--acc); color:var(--on); }
+    :focus-visible { outline:3px solid var(--acc); outline-offset:2px; }
+    dt { font-weight:600; margin-top:.8rem; } dd { margin:0; color:var(--mut); }
+    footer { margin-top:2.5rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--mut); font-size:.9rem; }
   </style>
 </head>
 <body>
-  <h1>Asterward Calendar Feeds</h1>
-  <p>Subscribable calendars. Use the webcal link on Apple devices, or paste the https link into Outlook or Google Calendar.</p>
-  <ul>
-    <li><strong>Sydney Motorsport Park</strong>: <a href="calendar.ics">calendar.ics</a>
-      · <a href="webcal://akumarau.github.io/calendar/calendar.ics">webcal</a><br>
-      Generated daily from the Sydney Motorsport Park event calendar.</li>
-    <li><strong>Astro · Milky Way 2027</strong>: <a href="milky-way-2027.ics">milky-way-2027.ics</a>
-      · <a href="webcal://akumarau.github.io/calendar/milky-way-2027.ics">webcal</a><br>
-      New moon Saturday shoots near Sydney, February to October.</li>
-    <li><strong>Astro · Full Moon 2027</strong>: <a href="full-moon-2027.ics">full-moon-2027.ics</a>
-      · <a href="webcal://akumarau.github.io/calendar/full-moon-2027.ics">webcal</a><br>
-      Long lens moonrise alignments with landmarks, with exact camera pins.</li>
-  </ul>
+<main>
+  <img class="banner" src="banner.jpg" width="1600" height="640" alt="Night scene of a Sydney style coast: the Milky Way and a full moon over the sea, an arch bridge, a lighthouse on a headland, and light trails on a race track.">
+  <h1>Sydney calendar feeds</h1>
+  <p>Three free calendars for Outlook, Apple Calendar and Google Calendar. Subscribe once and they stay up to date.</p>
+
+  <div class="feeds">
+    <section class="feed">
+      <h3>Milky Way 2027</h3>
+      <p>12 nights near Sydney, February to October, with places, times and tides.</p>
+      <code>https://akumarau.github.io/calendar/milky-way-2027.ics</code>
+      <div class="act"><button type="button">Copy address</button><a href="webcal://akumarau.github.io/calendar/milky-way-2027.ics">Open in Apple Calendar</a></div>
+    </section>
+    <section class="feed">
+      <h3>Full Moon 2027</h3>
+      <p>12 evenings when the rising moon meets a landmark, with exact camera pins.</p>
+      <code>https://akumarau.github.io/calendar/full-moon-2027.ics</code>
+      <div class="act"><button type="button">Copy address</button><a href="webcal://akumarau.github.io/calendar/full-moon-2027.ics">Open in Apple Calendar</a></div>
+    </section>
+    <section class="feed">
+      <h3>Sydney Motorsport Park</h3>
+      <p>Track days, races and driver training, refreshed daily from the venue's public calendar.</p>
+      <code>https://akumarau.github.io/calendar/calendar.ics</code>
+      <div class="act"><button type="button">Copy address</button><a href="webcal://akumarau.github.io/calendar/calendar.ics">Open in Apple Calendar</a></div>
+    </section>
+  </div>
+
+  <h2>How to subscribe</h2>
+  <p>Copy an address above, then follow the steps for your calendar.</p>
+  <dl>
+    <dt>Outlook on the web</dt><dd>Calendar, Add calendar, Subscribe from web. Paste the address, name it, then Import.</dd>
+    <dt>iPhone or iPad</dt><dd>In the Calendar app: Calendars, Add Calendar, Add Subscription Calendar. Paste the address.</dd>
+    <dt>Mac</dt><dd>In Calendar: File, New Calendar Subscription. Paste the address, then Subscribe.</dd>
+    <dt>Google Calendar on the web</dt><dd>Beside Other calendars: the plus sign, From URL. Paste the address, then Add calendar.</dd>
+  </dl>
+
+  <footer>Not an official Sydney Motorsport Park feed. Check conditions, access and event details before you travel. <a href="https://github.com/akumarau/calendar">Source and method on GitHub</a>.</footer>
+</main>
+<script>
+  document.querySelectorAll('.act button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var c = b.closest('.feed').querySelector('code');
+      function sel() { var r = document.createRange(); r.selectNodeContents(c); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, now copy'; }
+      if (!navigator.clipboard) { sel(); return; }
+      navigator.clipboard.writeText(c.textContent).then(function () {
+        b.textContent = 'Copied';
+        setTimeout(function () { b.textContent = 'Copy address'; }, 2000);
+      }, sel);
+    });
+  });
+</script>
 </body>
 </html>

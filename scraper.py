@@ -1,13 +1,11 @@
 from __future__ import annotations
 
-# Repository setup trigger: run the calendar sync workflow after initial configuration.
-
 import hashlib
 import json
 import os
 import re
 from dataclasses import asdict, dataclass
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlparse
@@ -21,6 +19,30 @@ TARGET_URL = os.environ.get(
 )
 OUT_DIR = Path(os.environ.get("SMSP_OUTPUT_DIR", "docs"))
 TIMEZONE = "Australia/Sydney"
+
+# Refuse to publish when a scrape finds far fewer events than the last good run.
+MIN_SHARE_OF_LAST_RUN = float(os.environ.get("SMSP_MIN_SHARE", "0.5"))
+
+# Calendar apps need these rules to place Sydney times correctly.
+VTIMEZONE = [
+    "BEGIN:VTIMEZONE",
+    f"TZID:{TIMEZONE}",
+    "BEGIN:STANDARD",
+    "DTSTART:19700405T030000",
+    "RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU",
+    "TZOFFSETFROM:+1100",
+    "TZOFFSETTO:+1000",
+    "TZNAME:AEST",
+    "END:STANDARD",
+    "BEGIN:DAYLIGHT",
+    "DTSTART:19701004T020000",
+    "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=1SU",
+    "TZOFFSETFROM:+1000",
+    "TZOFFSETTO:+1100",
+    "TZNAME:AEDT",
+    "END:DAYLIGHT",
+    "END:VTIMEZONE",
+]
 
 MONTHS = {
     "jan": 1,
@@ -421,7 +443,7 @@ def event_from_candidate(candidate: dict[str, str]) -> Event | None:
 
 
 def render_ics(events: list[Event]) -> str:
-    now = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
+    now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -432,6 +454,7 @@ def render_ics(events: list[Event]) -> str:
         f"X-WR-TIMEZONE:{TIMEZONE}",
         "REFRESH-INTERVAL;VALUE=DURATION:P1D",
         "X-PUBLISHED-TTL:P1D",
+        *VTIMEZONE,
     ]
 
     for event in sorted(events, key=lambda x: (x.start, x.title.lower())):
@@ -532,6 +555,19 @@ def dedupe(events: list[Event]) -> list[Event]:
         )
 
     return merged
+
+
+def check_event_count(new_count: int, events_file: Path) -> None:
+    """Stop before overwriting a good feed with an empty or partial scrape."""
+    try:
+        last_count = len(json.loads(events_file.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        last_count = 0
+    if new_count == 0 or new_count < last_count * MIN_SHARE_OF_LAST_RUN:
+        raise SystemExit(
+            f"Found {new_count} events, but the last run had {last_count}. "
+            "Keeping the published calendar unchanged."
+        )
 
 
 def main() -> None:
@@ -662,10 +698,11 @@ def main() -> None:
 
     raw_event_count = len(events)
     events = dedupe(events)
+    check_event_count(len(events), OUT_DIR / "events.json")
 
     debug = {
         "target_url": TARGET_URL,
-        "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
+        "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "page_title": page_title,
         "body_text_preview": body_text[:12000],
         "candidate_count": len(candidates),
@@ -683,7 +720,7 @@ def main() -> None:
         json.dumps([asdict(e) for e in sorted(events, key=lambda x: x.start)], indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
-    (OUT_DIR / "calendar.ics").write_text(render_ics(events), encoding="utf-8")
+    (OUT_DIR / "calendar.ics").write_text(render_ics(events), encoding="utf-8", newline="")
 
     print(f"Rendered {len(events)} events to {OUT_DIR / 'calendar.ics'}")
     print(f"Captured {len(candidates)} link candidates and {len(network_json)} JSON responses")
