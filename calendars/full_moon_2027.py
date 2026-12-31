@@ -141,6 +141,15 @@ PLAN = [
               "The exact pin is within metres of the reserve's usual photo spot.",
          notes=["Popular spot on full moon nights. Arrive early to claim the line.",
                 "Twilight bridge climbers may be on the arch. At 400 mm they make a strong silhouette against the moon."]),
+    dict(evening=date(2027, 6, 19), vp="Blues Point Reserve", lm="Sydney Harbour Bridge",
+         title="Winter moon on the lit arch",
+         what="The winter full moon rising at sunset and reaching the top of the Harbour Bridge arch just as "
+              "blue hour ends, seen from Blues Point with the bridge lights on.",
+         notes=["The exact pin is about 30 m from the reserve pin. Check that it falls on open ground, then fine tune.",
+                "North Sydney Council fenced off part of the south western foreshore in July 2026. Check that the "
+                "reserve is fully open and stay outside any fence.",
+                "The bridge is lit by the time of the alignment. Shoot separate frames for the moon and the steel, then blend.",
+                "Popular spot on full moon nights. Arrive early to claim the line."]),
     dict(evening=date(2027, 7, 18), vp="Norah Head Rock Pool", lm="Norah Head Lighthouse",
          title="Moonrise behind the lighthouse at sunset",
          what="The full moon rising behind Norah Head Lighthouse across Cabbage Tree Bay, a few minutes "

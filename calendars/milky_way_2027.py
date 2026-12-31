@@ -3,7 +3,7 @@
 
 Run: python calendars/milky_way_2027.py   (needs: pip install -r calendars/requirements-astro.txt)
 
-Nights sit close to each new moon. Sky positions are computed at build time.
+Every night has a dark, moonless window. Sky positions are computed at build time.
 """
 from datetime import date, datetime, timedelta
 
@@ -127,6 +127,44 @@ NIGHTS = [
          notes=["The park has powered and unpowered camp sites. Camping is the simplest way to be on the shore after dark.",
                 "Expect cold, damp air in May at 790 m. Use a dew heater on the lens.",
                 "Low hills across the lake sit about 3 degrees high, so the core clears them early."]),
+    dict(evening=date(2027, 6, 5), region="Kiama",
+         site="Bombo Headland Quarry", title="Winter core rising over the basalt columns",
+         cam=(-34.65005, 150.86242), cam_name="Bombo Headland Quarry Geological Site viewpoint, Commissioners Lane, Bombo NSW 2533",
+         subject=(-34.65037, 150.86344), subject_name="Bombo basalt columns",
+         what="The core rising over the ocean behind the hexagonal basalt columns of the old Bombo quarry, "
+              "from the moment the sky is dark. New moon is the same morning, so there is no moonlight at all.",
+         kit=KIT_WIDE,
+         notes=["Kiama Council lists the quarry staircase as open. The steps are steep and the ground around them is uneven. "
+                "Check access and parking with the council before you go.",
+                "Old quarry: loose rock and drop offs. Scout in daylight and keep to marked paths.",
+                "The tide is very high in the middle of this window. Stay on the upper terrace, well above the water.",
+                "The columns can block the lowest part of the core. Shoot from the upper terrace.",
+                "A low level light panel on the columns from the side adds texture. Keep it dim."],
+         tide="Port Kembla"),
+    dict(evening=date(2027, 6, 26), region="Central Coast",
+         site="Norah Head Lighthouse", title="Early evening core over the lighthouse", rising=True,
+         cam=(-33.27893, 151.56964), cam_name="Norah Head Rock Pool, Bald Street, Norah Head NSW 2263",
+         subject=(-33.28165, 151.57635), subject_name="Norah Head Lighthouse",
+         what="The core climbing over the Pacific beside Norah Head Lighthouse as soon as the sky is dark. "
+              "Low tide falls inside the window, and the moon does not rise until late evening.",
+         kit=KIT_WIDE,
+         notes=["Work from the public rock platform and foreshore, not the lighthouse grounds.",
+                "Rock platform: check swell and tide first. Wet rock is slippery in the dark.",
+                "Light from the lighthouse beam sweeps the frame. Time exposures between passes or blend.",
+                "Access for this date has not been checked. Look at Central Coast Council notices before you go."],
+         tide="Newcastle",
+         tide_limit_min=90),
+    dict(evening=date(2027, 7, 3), region="Lithgow",
+         site="Lake Lyell", title="Winter core high above the water", rising=True,
+         cam=(-33.52379, 150.07734), cam_name="Lake Lyell Recreation Park shoreline, Magpie Hollow Road, Rydal NSW 2790",
+         subject=None, subject_name=None,
+         what="The core already well up over the eastern arm of Lake Lyell when the sky goes dark, then climbing "
+              "steeply. A short, early session. Calm nights give a reflection.",
+         kit=KIT_WIDE + " " + KIT_TRACK,
+         notes=["The park has powered and unpowered camp sites. Camping is the simplest way to be on the shore after dark.",
+                "Winter opening and access after dark have not been checked. Call the park before you go.",
+                "Early July at 790 m can drop below freezing. Pack layers, watch for ice on the road and use a dew heater.",
+                "Low hills across the lake sit about 3 degrees high, well below the core."]),
     dict(evening=date(2027, 7, 31), region="Kangaroo Valley",
          site="Hampden Bridge", title="Core descending over the sandstone towers",
          cam=(-34.72736, 150.52311), cam_name="Riverside viewpoint east of Hampden Bridge, Cullen Crescent, Kangaroo Valley NSW 2577",
@@ -269,7 +307,7 @@ def build():
         cam = nt["cam"]
         topo = A.site(*cam)
         n = A.night_summary(topo, nt["evening"])
-        pts = window(topo, n, nt["evening"].month <= 5, alt_min=8)
+        pts = window(topo, n, nt.get("rising", nt["evening"].month <= 6), alt_min=8)
         low = None
         if nt.get("tide_limit_min"):
             low = TD.nearest_low(nt["tide"], pts[len(pts) // 2][0])

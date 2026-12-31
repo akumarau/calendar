@@ -11,8 +11,8 @@ They update by themselves once you subscribe.
 
 | Calendar | What is in it | Address to subscribe to |
 |---|---|---|
-| **Milky Way 2027** | 12 nights, February to October, with places, times and tides | `https://akumarau.github.io/calendar/milky-way-2027.ics` |
-| **Full Moon 2027** | 12 evenings when the rising moon meets a landmark | `https://akumarau.github.io/calendar/full-moon-2027.ics` |
+| **Milky Way 2027** | 15 nights, February to October, with places, times and tides | `https://akumarau.github.io/calendar/milky-way-2027.ics` |
+| **Full Moon 2027** | 13 evenings when the rising moon meets a landmark | `https://akumarau.github.io/calendar/full-moon-2027.ics` |
 | **Sydney Motorsport Park** | Track days, races and driver training, refreshed daily | `https://akumarau.github.io/calendar/calendar.ics` |
 
 ## Subscribe
@@ -78,7 +78,7 @@ Each event carries alerts 2 days before (weather check) and 3 hours before the s
 
 ### Milky Way 2027
 
-Weekend nights near the new moon, plus one deep sky evening. Sea cave and rock platform sessions are limited to low tide plus or minus 90 minutes.
+Weekend nights with a dark, moonless window, plus one deep sky evening. Coastal events list the tides, and those with a low tide limit keep to 90 minutes either side.
 
 | Night | Site | Shot |
 |---|---|---|
@@ -90,6 +90,9 @@ Weekend nights near the new moon, plus one deep sky evening. Sea cave and rock p
 | Sat 10 Apr | Bombo Headland Quarry | Core above the basalt columns |
 | Sat 1 May | The Skillion, Terrigal | Core rising over the headland, no tide limit |
 | Sat 8 May | Lake Lyell | Core rising above the water |
+| Sat 5 Jun | Bombo Headland Quarry | Winter core rising over the basalt columns |
+| Sat 26 Jun | Norah Head Lighthouse | Early evening core over the lighthouse at low tide |
+| Sat 3 Jul | Lake Lyell | Winter core high above the water |
 | Sat 31 Jul | Hampden Bridge, Kangaroo Valley | Core descending over the sandstone towers |
 | Sat 28 Aug | Hassans Walls Lookout, Lithgow | Core setting over the Hartley Valley |
 | Sat 25 Sep | Pittwater, Palm Beach | Core over Pittwater and Ku-ring-gai Chase |
@@ -97,7 +100,7 @@ Weekend nights near the new moon, plus one deep sky evening. Sea cave and rock p
 
 ### Full Moon 2027
 
-Starts with the 24 December 2026 supermoon. Each event is the evening where moonrise lands closest to sunset. The June 2027 full moon is not included. The generator solves the exact camera pin where the rising moon sits on the landmark.
+Starts with the 24 December 2026 supermoon. Each event is the evening where moonrise lands closest to sunset. The generator solves the exact camera pin where the rising moon sits on the landmark.
 
 | Evening | Landmark | Camera spot | Alignment |
 |---|---|---|---|
@@ -107,6 +110,7 @@ Starts with the 24 December 2026 supermoon. Each event is the evening where moon
 | Mon 22 Mar | Barrenjoey Lighthouse | West Head Lookout | 18:46 |
 | Wed 21 Apr | Kiama Lighthouse | Black Beach, Kiama | 17:36 |
 | Thu 20 May | Sydney Harbour Bridge | Blues Point Reserve | 17:28 |
+| Sat 19 Jun | Sydney Harbour Bridge | Blues Point Reserve | 17:52 |
 | Sun 18 Jul | Norah Head Lighthouse | Norah Head Rock Pool | 17:00 |
 | Mon 16 Aug | Sydney Harbour Bridge | Blues Point Reserve | 17:24 |
 | Thu 16 Sep | Nobbys Lighthouse | Stockton foreshore | 18:12 |
