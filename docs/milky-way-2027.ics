@@ -1,0 +1,883 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Asterward//Milky Way 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro · Milky Way 2027
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Australia/Sydney
+BEGIN:STANDARD
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+TZOFFSETFROM:+1100
+TZOFFSETTO:+1000
+TZNAME:AEST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19701004T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=1SU
+TZOFFSETFROM:+1000
+TZOFFSETTO:+1100
+TZNAME:AEDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:milkyway2027-20270206@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270207T021000
+DTEND;TZID=Australia/Sydney:20270207T044500
+SUMMARY:Milky Way · Norah Head Lighthouse · Core rising beside the lighth
+ ouse
+LOCATION:Norah Head Rock Pool\, Bald Street\, Norah Head NSW 2263
+GEO:-33.27893;151.56964
+URL:https://www.google.com/maps/search/?api=1&query=-33.27893,151.56964
+DESCRIPTION:WHAT: The galactic core rising out of the Pacific beside Norah 
+ Head Lighthouse. Early season\, so the core is low and short lived before 
+ dawn. Frame the lighthouse low and let the core climb beside it.\n\nWHEN (
+ Sydney time)\nNight of Sat 06 Feb into Sun 07 Feb 2027.\nShoot window: 02:
+ 55 to 04:45 (core between 8° and 60° high\, sky fully dark\, moon down).
+ \nBest composition: about 04:45\, core 29° high in the ESE.\nArrive by 02
+ :10 to set up and focus.\nSunset 19:54 · astronomical dusk 21:25 · astro
+ nomical dawn 04:49 · sunrise 06:21\nMoon: new moon Sun 07 Feb 02:56. 0% l
+ it and below the horizon during the window. Moonrise Sun 06:35 · Moonset 
+ Sat 19:40\n\nCORE POSITION\n03:00  altitude 9°\, azimuth 119° ESE\n03:30
+   altitude 15°\, azimuth 115° ESE\n04:00  altitude 21°\, azimuth 112° 
+ ESE\n04:30  altitude 26°\, azimuth 109° ESE\n\nTIDES (BOM prediction\, N
+ ewcastle)\nNewcastle is the nearest BOM standard port. Treat times as appr
+ oximate for this site.\nLow water Sun 03:13  0.58 m\nAt the best compositi
+ on (04:45): about 0.75 m and rising.\nPredictions exclude swell\, wind set
+ up and wave run up. Check BOM coastal waters and swell forecasts on the da
+ y.\nSource table: https://www.bom.gov.au/ntc/IDO59001/IDO59001_2027_NSW_TP
+ 004.pdf\n\nCAMERA POSITION\nNorah Head Rock Pool\, Bald Street\, Norah Hea
+ d NSW 2263\nCamera pin: https://www.google.com/maps/search/?api=1&query=-3
+ 3.27893\,151.56964\nSubject pin (Norah Head Lighthouse): https://www.googl
+ e.com/maps/search/?api=1&query=-33.28165\,151.57635\nNorah Head Lighthouse
+  is 693 m away on bearing 116° (ESE). At 04:45 the core is 9 degrees left
+  of it\, 29° up. To stack the core straight above it\, move about 104 m t
+ o your right\, keeping the same distance.\nFrom North Sydney Station: abou
+ t 71 km in a straight line\, roughly 1 h 35 min by car without traffic (11
+ 0 km by road).\n\nKIT AND STARTING SETTINGS (full frame)\nFull frame ultra
+  wide lens at 12 to 14 mm for single frames. A 35 mm f/1.4 lens for a shar
+ per multi row panorama.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 
+ 16 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (NPF rule).\nForeground: se
+ parate longer frames at ISO 800 to 1600\, or blue hour frames from the sam
+ e tripod position.\nSturdy tripod\, red head torch\, dew heater strap on t
+ he lens.\n\nFIELD NOTES\n- Work from the public rock platform and foreshor
+ e\, not the lighthouse grounds.\n- Rock platform: check swell and tide fir
+ st. Wet rock is slippery in the dark.\n- Light from the lighthouse beam sw
+ eeps the frame. Time exposures between passes or blend.\n\nVERIFY BEFORE Y
+ OU GO\nTPE Web (camera pin\, subject pin and time set): https://app.photoe
+ phemeris.com/?ll=-33.27893\,151.56964&center=-33.27893\,151.56964&z=15&dt=
+ 2027-02-06T17%3A45%3A00.000Z&sll=-33.28165\,151.57635&fovb=115.9&fovhfov=1
+ 04.10&fovvfov=81.20&fovd=693&fovo=l&fovov=1\nPhotoPills: Planner > drop th
+ e pin at the camera coordinates > set the date and time above > Milky Way 
+ layer. Use Night AR on site to confirm the core path.\nCheck cloud (BOM an
+ d Windy) and light pollution (lightpollutionmap.info) two days out.\n\nSOU
+ RCES\nMoon phases: US Naval Observatory 2027 table (aa.usno.navy.mil).\nSu
+ n\, moon and core positions: computed with Skyfield and JPL DE421 for the 
+ camera pin.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m via O
+ penTopoData.\nTide predictions: Bureau of Meteorology 2027 tide tables\, C
+ opyright Commonwealth of Australia 2026. Based on Bureau of Meteorology in
+ formation that has been modified. The Bureau does not necessarily support 
+ or endorse\, or have any connection with\, this product\, and gives no war
+ ranty about the information. Full terms: page 4 of the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Norah Head Lighthouse · 
+ Core rising beside the lighthouse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Norah Head Lighthouse · 
+ Core rising beside the lighthouse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deepsky2027-20270211@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270211T180000
+DTEND;TZID=Australia/Sydney:20270212T010000
+SUMMARY:Deep sky workshop · Blue Mountains
+LOCATION:Blue Mountains NSW
+DESCRIPTION:WHAT: An evening of deep sky imaging in the Blue Mountains: set
+ up\, polar alignment\, focusing\, plate solving and capture\, then stackin
+ g and processing basics.\n\nWHEN (Sydney time)\nThursday 11 February 2027\
+ , about 18:00 to 01:00\nSunset 19:55 · astronomical dusk 21:26 · Moonset
+  21:58.\nMoon: new moon Sun 07 Feb 02:56. Waxing crescent\, 21% lit at ast
+ ronomical dusk and setting early\, so the evening sky goes dark quickly.\n
+ \nTARGET ALTITUDES (Blue Mountains\, altitude and direction)\nOrion Nebula
+  (M42): 21:30 61° N · 23:30 47° WNW · 01:30 24° W\nRosette Nebula (NG
+ C 2237): 21:30 50° NNE · 23:30 47° NNW · 01:30 29° WNW\nTarantula Neb
+ ula (NGC 2070): 21:30 54° S · 23:30 50° SSW · 01:30 40° SSW\nCarina N
+ ebula (NGC 3372): 21:30 37° SE · 23:30 52° SSE · 01:30 62° SSE\n\nWHE
+ RE\nBlue Mountains NSW. General area only.\n\nFIELD NOTES\n- Nights at abo
+ ut 1\,000 m can be cool even in February. Pack layers.\n- Use a red head t
+ orch and let your eyes adapt to the dark.\n- Check cloud (BOM and Windy) t
+ wo days out.\n\nSOURCES\nSun\, moon and target positions: computed with Sk
+ yfield and JPL DE421.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Deep Sky · Blue Mountains · Deep sky
+  workshop
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Deep Sky · Blue Mountains · Deep sky
+  workshop
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270305@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270306T002500
+DTEND;TZID=Australia/Sydney:20270306T030000
+SUMMARY:Milky Way · Little Blowhole · Core rising over the Little Blowhol
+ e rock platform
+LOCATION:Little Blowhole\, off Tingira Crescent\, Kiama NSW 2533
+GEO:-34.68671;150.85915
+URL:https://www.google.com/maps/search/?api=1&query=-34.68671,150.85915
+DESCRIPTION:WHAT: The core rising out of the Pacific above the dark volcani
+ c rock platform and the Little Blowhole. Close to Cathedral Rocks.\n\nWHEN
+  (Sydney time)\nNight of Fri 05 Mar into Sat 06 Mar 2027.\nShoot window: 0
+ 1:10 to 03:00 (core between 8° and 60° high\, sky fully dark\, moon down
+ \, low tide).\nRock platform shoot: the window is cut to low tide plus or 
+ minus 90 minutes.\nBest composition: about 03:00\, core 29° high in the E
+ SE.\nArrive by 00:25 to set up and focus.\nSunset 19:29 · astronomical du
+ sk 20:55 · astronomical dawn 05:21 · sunrise 06:47\nMoon: new moon Mon 0
+ 8 Mar 20:29. 7% lit and below the horizon during the window. Moonrise Sat 
+ 04:26 · Moonset Fri 17:47\n\nCORE POSITION\n01:30  altitude 12°\, azimut
+ h 117° ESE\n02:00  altitude 18°\, azimuth 113° ESE\n02:30  altitude 23
+ °\, azimuth 110° ESE\n03:00  altitude 29°\, azimuth 107° ESE\n\nTIDES 
+ (BOM prediction\, Port Kembla)\nPort Kembla is the nearest BOM standard po
+ rt. Treat times as approximate for this site.\nThe window above is cut to 
+ low tide 01:33 (0.57 m) plus or minus 90 minutes.\nLow water Sat 01:33  0.
+ 57 m\nAt the best composition (03:00): about 0.70 m and rising.\nPredictio
+ ns exclude swell\, wind setup and wave run up. Check BOM coastal waters an
+ d swell forecasts on the day.\nSource table: https://www.bom.gov.au/ntc/ID
+ O59001/IDO59001_2027_NSW_TP006.pdf\n\nCAMERA POSITION\nLittle Blowhole\, o
+ ff Tingira Crescent\, Kiama NSW 2533\nCamera pin: https://www.google.com/m
+ aps/search/?api=1&query=-34.68671\,150.85915\nFace ESE (azimuth 107°) at 
+ 03:00.\nFrom North Sydney Station: about 99 km in a straight line\, roughl
+ y 1 h 55 min by car without traffic (129 km by road).\n\nKIT AND STARTING 
+ SETTINGS (full frame)\nFull frame ultra wide lens at 12 to 14 mm for singl
+ e frames. A 35 mm f/1.4 lens for a sharper multi row panorama.\n12 mm f/2.
+ 8: ISO 3200\, up to 19 s. 14 mm: up to 16 s. 24 mm: up to 9 s. 35 mm f/1.4
+ : up to 5 s (NPF rule).\nForeground: separate longer frames at ISO 800 to 
+ 1600\, or blue hour frames from the same tripod position.\nSturdy tripod\,
+  red head torch\, dew heater strap on the lens.\n\nFIELD NOTES\n- Access: 
+ car park and lookout off Tingira Crescent\, about 2 km south of Kiama town
+ . The site is a little hard to find\, so check it in daylight.\n- Official
+  listing: free entry\, car park\, lookouts. Not suitable for people with a
+ ccess needs.\n- The blowhole fires best with a north east swell. That same
+  swell makes the platform dangerous. Shoot from the lookout if waves reach
+  the rocks.\n- Clear ocean horizon to the ESE. No terrain above 1 degree.\
+ n\nVERIFY BEFORE YOU GO\nTPE Web (camera pin\, subject pin and time set): 
+ https://app.photoephemeris.com/?ll=-34.68671\,150.85915&center=-34.68671\,
+ 150.85915&z=15&dt=2027-03-05T16%3A00%3A00.000Z\nPhotoPills: Planner > drop
+  the pin at the camera coordinates > set the date and time above > Milky W
+ ay layer. Use Night AR on site to confirm the core path.\nCheck cloud (BOM
+  and Windy) and light pollution (lightpollutionmap.info) two days out.\n\n
+ SOURCES\nMoon phases: US Naval Observatory 2027 table (aa.usno.navy.mil).\
+ nSun\, moon and core positions: computed with Skyfield and JPL DE421 for t
+ he camera pin.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m vi
+ a OpenTopoData.\nTide predictions: Bureau of Meteorology 2027 tide tables\
+ , Copyright Commonwealth of Australia 2026. Based on Bureau of Meteorology
+  information that has been modified. The Bureau does not necessarily suppo
+ rt or endorse\, or have any connection with\, this product\, and gives no 
+ warranty about the information. Full terms: page 4 of the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Little Blowhole · Core r
+ ising over the Little Blowhole rock platform
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Little Blowhole · Core r
+ ising over the Little Blowhole rock platform
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270306@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270307T001800
+DTEND;TZID=Australia/Sydney:20270307T051800
+SUMMARY:Milky Way · Cathedral Rocks · Core over the rock stacks and throu
+ gh the sea cave
+LOCATION:Cliff Drive viewpoint above Cathedral Rocks\, Kiama Downs NSW 2533
+GEO:-34.64444;150.85547
+URL:https://www.google.com/maps/search/?api=1&query=-34.64444,150.85547
+DESCRIPTION:WHAT: Two compositions. First\, the core framed by the sea cave
+  in the cliff\, looking out to the main sea stack\, while the tide is low.
+  Second\, the core rising over the Cathedral Rocks sea stacks from the cli
+ ff top\, which works all night.\n\nWHEN (Sydney time)\nNight of Sat 06 Mar
+  into Sun 07 Mar 2027.\nShoot window: 01:03 to 05:18 (core between 8° and
+  60° high\, sky fully dark\, moon down).\nBest composition: about 02:58\,
+  core 30° high in the ESE.\nArrive by 00:18 to set up and focus.\nSunset 
+ 19:27 · astronomical dusk 20:53 · astronomical dawn 05:22 · sunrise 06:
+ 48\nMoon: new moon Mon 08 Mar 20:29. 3% lit and below the horizon during t
+ he window. Moonrise Sun 05:25 · Moonset Sat 18:16\n\nCORE POSITION\n01:30
+   altitude 13°\, azimuth 117° ESE\n02:00  altitude 19°\, azimuth 113° 
+ ESE\n02:30  altitude 24°\, azimuth 110° ESE\n03:00  altitude 30°\, azim
+ uth 106° ESE\n03:30  altitude 36°\, azimuth 103° ESE\n04:00  altitude 4
+ 2°\, azimuth 100° E\n04:30  altitude 48°\, azimuth 96° E\n05:00  altit
+ ude 55°\, azimuth 93° E\n\nSEA CAVE WINDOW (Cathedral Rocks sea cave)\n0
+ 1:03 to 03:38: low tide 02:13 (0.52 m) plus or minus 90 minutes\, inside t
+ he dark sky window.\nCore 8° high at 120° ESE at the start\, 38° at 102
+ ° at the end.\nBe out of the cave by 03:38. Then shoot the stacks from th
+ e cliff top until 05:18.\nAccess pin: https://www.google.com/maps/search/?
+ api=1&query=-34.63931\,150.85258 (Parking opposite Moona Avenue\, North Ki
+ ama Drive\, Kiama Downs NSW 2533)\nSEA CAVE SAFETY: scout the cave\, the a
+ pproach and your exit in daylight on an earlier visit.\nOnly go in on a fa
+ lling or low tide with small swell. Leave the cave by the time shown\, wha
+ tever the shot.\nNever go alone. Carry a phone in a dry bag and a spare he
+ ad torch. Watch every set of waves.\n\nTIDES (BOM prediction\, Port Kembla
+ )\nPort Kembla is the nearest BOM standard port. Treat times as approximat
+ e for this site.\nLow water Sun 02:13  0.52 m\nHigh water Sun 08:35  1.66 
+ m\nAt the best composition (02:58): about 0.56 m and rising.\nPredictions 
+ exclude swell\, wind setup and wave run up. Check BOM coastal waters and s
+ well forecasts on the day.\nSource table: https://www.bom.gov.au/ntc/IDO59
+ 001/IDO59001_2027_NSW_TP006.pdf\n\nCAMERA POSITION\nCliff Drive viewpoint 
+ above Cathedral Rocks\, Kiama Downs NSW 2533\nCamera pin: https://www.goog
+ le.com/maps/search/?api=1&query=-34.64444\,150.85547\nSubject pin (Cathedr
+ al Rocks sea stacks): https://www.google.com/maps/search/?api=1&query=-34.
+ 64481\,150.85670\nCathedral Rocks sea stacks is 120 m away on bearing 110
+ ° (ESE). At 02:58 the core is 4 degrees left of it\, 30° up. To stack th
+ e core straight above it\, move about 8 m to your right\, keeping the same
+  distance.\nFrom North Sydney Station: about 95 km in a straight line\, ro
+ ughly 1 h 50 min by car without traffic (121 km by road).\n\nKIT AND START
+ ING SETTINGS (full frame)\nFull frame ultra wide lens at 12 to 14 mm for s
+ ingle frames. A 35 mm f/1.4 lens for a sharper multi row panorama.\n12 mm 
+ f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 16 s. 24 mm: up to 9 s. 35 mm f
+ /1.4: up to 5 s (NPF rule).\nForeground: separate longer frames at ISO 800
+  to 1600\, or blue hour frames from the same tripod position.\nSturdy trip
+ od\, red head torch\, dew heater strap on the lens.\n\nFIELD NOTES\n- Acce
+ ss: park opposite Moona Avenue on North Kiama Drive\, take a path down to 
+ Jones Beach\, turn right and walk to the headland.\n- The cave sits in the
+  cliff with a framed view of a main sea stack. Its exact spot and mouth di
+ rection are not mapped\, so drop your own pin on the daylight scout and ch
+ eck the core line with PhotoPills Night AR.\n- The cliff top viewpoint nee
+ ds no tide. Move up there once the cave window closes.\n- Long exposure sm
+ ooths the surf around the stacks. Shoot the foreground at blue hour if pos
+ sible.\n\nVERIFY BEFORE YOU GO\nTPE Web (camera pin\, subject pin and time
+  set): https://app.photoephemeris.com/?ll=-34.64444\,150.85547&center=-34.
+ 64444\,150.85547&z=15&dt=2027-03-06T15%3A58%3A00.000Z&sll=-34.64481\,150.8
+ 5670&fovb=110.1&fovhfov=104.10&fovvfov=81.20&fovd=120&fovo=l&fovov=1\nPhot
+ oPills: Planner > drop the pin at the camera coordinates > set the date an
+ d time above > Milky Way layer. Use Night AR on site to confirm the core p
+ ath.\nCheck cloud (BOM and Windy) and light pollution (lightpollutionmap.i
+ nfo) two days out.\n\nSOURCES\nMoon phases: US Naval Observatory 2027 tabl
+ e (aa.usno.navy.mil).\nSun\, moon and core positions: computed with Skyfie
+ ld and JPL DE421 for the camera pin.\nCoordinates: OpenStreetMap. Terrain 
+ horizons: SRTM 30 m via OpenTopoData.\nTide predictions: Bureau of Meteoro
+ logy 2027 tide tables\, Copyright Commonwealth of Australia 2026. Based on
+  Bureau of Meteorology information that has been modified. The Bureau does
+  not necessarily support or endorse\, or have any connection with\, this p
+ roduct\, and gives no warranty about the information. Full terms: page 4 o
+ f the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Cathedral Rocks · Core o
+ ver the rock stacks and through the sea cave
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Cathedral Rocks · Core o
+ ver the rock stacks and through the sea cave
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270402@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270402T223400
+DTEND;TZID=Australia/Sydney:20270403T015900
+SUMMARY:Milky Way · Bogey Hole · Core over the convict cut ocean pool
+LOCATION:The Bogey Hole\, below King Edward Park\, York Drive\, Newcastle N
+ SW 2300
+GEO:-32.93522;151.78164
+URL:https://www.google.com/maps/search/?api=1&query=-32.93522,151.78164
+DESCRIPTION:WHAT: The core rising over the Tasman Sea above the Bogey Hole\
+ , the ocean pool cut into the rock platform by convicts in about 1820.\n\n
+ WHEN (Sydney time)\nNight of Fri 02 Apr into Sat 03 Apr 2027.\nShoot windo
+ w: 23:19 to 01:59 (core between 8° and 60° high\, sky fully dark\, moon 
+ down\, low tide).\nRock platform shoot: the window is cut to low tide plus
+  or minus 90 minutes.\nBest composition: about 01:14\, core 30° high in t
+ he ESE.\nArrive by 22:34 to set up and focus.\nSunset 18:47 · astronomica
+ l dusk 20:09 · astronomical dawn 05:43 · sunrise 07:05\nMoon: new moon W
+ ed 07 Apr 09:51. 19% lit and below the horizon during the window. Moonrise
+  Sat 03:13 · Moonset Fri 16:09\n\nCORE POSITION\n23:30  altitude 10°\, a
+ zimuth 118° ESE\n00:00  altitude 16°\, azimuth 115° ESE\n00:30  altitud
+ e 22°\, azimuth 111° ESE\n01:00  altitude 28°\, azimuth 108° ESE\n01:3
+ 0  altitude 34°\, azimuth 105° ESE\n02:00  altitude 40°\, azimuth 102°
+  ESE\n\nTIDES (BOM prediction\, Newcastle)\nNewcastle is the nearest BOM s
+ tandard port. Treat times as approximate for this site.\nThe window above 
+ is cut to low tide 00:30 (0.80 m) plus or minus 90 minutes.\nLow water Sat
+  00:30  0.80 m\nAt the best composition (01:14): about 0.83 m and rising.\
+ nPredictions exclude swell\, wind setup and wave run up. Check BOM coastal
+  waters and swell forecasts on the day.\nSource table: https://www.bom.gov
+ .au/ntc/IDO59001/IDO59001_2027_NSW_TP004.pdf\n\nCAMERA POSITION\nThe Bogey
+  Hole\, below King Edward Park\, York Drive\, Newcastle NSW 2300\nCamera p
+ in: https://www.google.com/maps/search/?api=1&query=-32.93522\,151.78164\n
+ Face ESE (azimuth 107°) at 01:14.\nFrom North Sydney Station: about 114 k
+ m in a straight line\, roughly 2 h 10 min by car without traffic (159 km b
+ y road).\n\nKIT AND STARTING SETTINGS (full frame)\nFull frame ultra wide 
+ lens at 12 to 14 mm for single frames. A 35 mm f/1.4 lens for a sharper mu
+ lti row panorama.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 16 s. 
+ 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (NPF rule).\nForeground: separate
+  longer frames at ISO 800 to 1600\, or blue hour frames from the same trip
+ od position.\nSturdy tripod\, red head torch\, dew heater strap on the len
+ s.\n\nFIELD NOTES\n- Access: steps lead down from King Edward Park to the 
+ pool platform. Park on York Drive or at the top of The Terrace and walk do
+ wn through the park.\n- Official listing: free entry. Not suitable for peo
+ ple with access needs.\n- Waves break over the pool in any real swell\, an
+ d people have been washed off these rocks. Shoot from the steps or the cli
+ ff top if sets reach the platform.\n- Open ocean to the ESE. Newcastle cit
+ y glow sits behind you to the west.\n\nVERIFY BEFORE YOU GO\nTPE Web (came
+ ra pin\, subject pin and time set): https://app.photoephemeris.com/?ll=-32
+ .93522\,151.78164&center=-32.93522\,151.78164&z=15&dt=2027-04-02T14%3A14%3
+ A00.000Z\nPhotoPills: Planner > drop the pin at the camera coordinates > s
+ et the date and time above > Milky Way layer. Use Night AR on site to conf
+ irm the core path.\nCheck cloud (BOM and Windy) and light pollution (light
+ pollutionmap.info) two days out.\n\nSOURCES\nMoon phases: US Naval Observa
+ tory 2027 table (aa.usno.navy.mil).\nSun\, moon and core positions: comput
+ ed with Skyfield and JPL DE421 for the camera pin.\nCoordinates: OpenStree
+ tMap. Terrain horizons: SRTM 30 m via OpenTopoData.\nTide predictions: Bur
+ eau of Meteorology 2027 tide tables\, Copyright Commonwealth of Australia 
+ 2026. Based on Bureau of Meteorology information that has been modified. T
+ he Bureau does not necessarily support or endorse\, or have any connection
+  with\, this product\, and gives no warranty about the information. Full t
+ erms: page 4 of the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Bogey Hole · Core over t
+ he convict cut ocean pool
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Bogey Hole · Core over t
+ he convict cut ocean pool
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270410@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270410T210300
+DTEND;TZID=Australia/Sydney:20270411T020800
+SUMMARY:Milky Way · Bombo Headland Quarry · Core above the basalt columns
+LOCATION:Bombo Headland Quarry Geological Site viewpoint\, Commissioners La
+ ne\, Bombo NSW 2533
+GEO:-34.65005;150.86242
+URL:https://www.google.com/maps/search/?api=1&query=-34.65005,150.86242
+DESCRIPTION:WHAT: The core rising in the east above the hexagonal basalt co
+ lumns of the old Bombo quarry\, with the ocean behind. The best core posit
+ ion of the coastal set.\n\nWHEN (Sydney time)\nNight of Sat 10 Apr into Su
+ n 11 Apr 2027.\nShoot window: 21:48 to 02:08 (core between 8° and 60° hi
+ gh\, sky fully dark\, moon down).\nBest composition: about 23:43\, core 30
+ ° high in the ESE.\nArrive by 21:03 to set up and focus.\nSunset 17:40 ·
+  astronomical dusk 19:03 · astronomical dawn 04:52 · sunrise 06:16\nMoon
+ : new moon Wed 07 Apr 09:51. 15% lit and below the horizon during the wind
+ ow. Moonrise Sun 10:46 · Moonset Sat 19:25\n\nCORE POSITION\n22:00  altit
+ ude 11°\, azimuth 118° ESE\n22:30  altitude 16°\, azimuth 114° ESE\n23
+ :00  altitude 22°\, azimuth 111° ESE\n23:30  altitude 28°\, azimuth 108
+ ° ESE\n00:00  altitude 34°\, azimuth 104° ESE\n00:30  altitude 40°\, a
+ zimuth 101° E\n01:00  altitude 46°\, azimuth 98° E\n01:30  altitude 52
+ °\, azimuth 94° E\n02:00  altitude 58°\, azimuth 90° E\n\nTIDES (BOM p
+ rediction\, Port Kembla)\nPort Kembla is the nearest BOM standard port. Tr
+ eat times as approximate for this site.\nHigh water Sat 22:41  1.79 m\nLow
+  water Sun 05:27  0.40 m\nAt the best composition (23:43): about 1.71 m an
+ d falling.\nPredictions exclude swell\, wind setup and wave run up. Check 
+ BOM coastal waters and swell forecasts on the day.\nSource table: https://
+ www.bom.gov.au/ntc/IDO59001/IDO59001_2027_NSW_TP006.pdf\n\nCAMERA POSITION
+ \nBombo Headland Quarry Geological Site viewpoint\, Commissioners Lane\, B
+ ombo NSW 2533\nCamera pin: https://www.google.com/maps/search/?api=1&query
+ =-34.65005\,150.86242\nSubject pin (Bombo basalt columns): https://www.goo
+ gle.com/maps/search/?api=1&query=-34.65037\,150.86344\nBombo basalt column
+ s is 100 m away on bearing 111° (ESE). At 23:43 the core is 5 degrees lef
+ t of it\, 30° up. To stack the core straight above it\, move about 8 m to
+  your right\, keeping the same distance.\nFrom North Sydney Station: about
+  95 km in a straight line\, roughly 1 h 50 min by car without traffic (123
+  km by road).\n\nKIT AND STARTING SETTINGS (full frame)\nFull frame ultra 
+ wide lens at 12 to 14 mm for single frames. A 35 mm f/1.4 lens for a sharp
+ er multi row panorama.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 1
+ 6 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (NPF rule).\nForeground: sep
+ arate longer frames at ISO 800 to 1600\, or blue hour frames from the same
+  tripod position.\nSturdy tripod\, red head torch\, dew heater strap on th
+ e lens.\n\nFIELD NOTES\n- Confirm current track and car park access with K
+ iama Council before the trip.\n- Old quarry: loose rock and drop offs. Sco
+ ut in daylight and keep to marked paths.\n- The columns can block the lowe
+ st part of the core. Shoot from the upper terrace.\n- A low level light pa
+ nel on the columns from the side adds texture. Keep it dim.\n\nVERIFY BEFO
+ RE YOU GO\nTPE Web (camera pin\, subject pin and time set): https://app.ph
+ otoephemeris.com/?ll=-34.65005\,150.86242&center=-34.65005\,150.86242&z=15
+ &dt=2027-04-10T13%3A43%3A00.000Z&sll=-34.65037\,150.86344&fovb=110.9&fovhf
+ ov=104.10&fovvfov=81.20&fovd=100&fovo=l&fovov=1\nPhotoPills: Planner > dro
+ p the pin at the camera coordinates > set the date and time above > Milky 
+ Way layer. Use Night AR on site to confirm the core path.\nCheck cloud (BO
+ M and Windy) and light pollution (lightpollutionmap.info) two days out.\n\
+ nSOURCES\nMoon phases: US Naval Observatory 2027 table (aa.usno.navy.mil).
+ \nSun\, moon and core positions: computed with Skyfield and JPL DE421 for 
+ the camera pin.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m v
+ ia OpenTopoData.\nTide predictions: Bureau of Meteorology 2027 tide tables
+ \, Copyright Commonwealth of Australia 2026. Based on Bureau of Meteorolog
+ y information that has been modified. The Bureau does not necessarily supp
+ ort or endorse\, or have any connection with\, this product\, and gives no
+  warranty about the information. Full terms: page 4 of the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Bombo Headland Quarry · 
+ Core above the basalt columns
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Bombo Headland Quarry · 
+ Core above the basalt columns
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270501@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270501T194300
+DTEND;TZID=Australia/Sydney:20270502T004300
+SUMMARY:Milky Way · The Skillion\, Terrigal · Core rising over the Skilli
+ on headland
+LOCATION:The Skillion\, Terrigal Haven\, Terrigal NSW 2260
+GEO:-33.45104;151.45173
+URL:https://www.google.com/maps/search/?api=1&query=-33.45104,151.45173
+DESCRIPTION:WHAT: The core rising over the open Pacific from the grassy Ski
+ llion headland\, with the steep slope dropping to the sea in the foregroun
+ d. No tide limit\, so it is the easiest night of the set.\n\nWHEN (Sydney 
+ time)\nNight of Sat 01 May into Sun 02 May 2027.\nShoot window: 20:28 to 0
+ 0:43 (core between 8° and 60° high\, sky fully dark\, moon down).\nBest 
+ composition: about 22:18\, core 30° high in the ESE.\nArrive by 19:43 to 
+ set up and focus.\nSunset 17:14 · astronomical dusk 18:38 · astronomical
+  dawn 05:04 · sunrise 06:28\nMoon: new moon Thu 06 May 20:58. 26% lit and
+  below the horizon during the window. Moonrise Sun 01:56 · Moonset Sat 14
+ :06\n\nCORE POSITION\n20:30  altitude 9°\, azimuth 119° ESE\n21:00  alti
+ tude 15°\, azimuth 115° ESE\n21:30  altitude 21°\, azimuth 112° ESE\n2
+ 2:00  altitude 26°\, azimuth 109° ESE\n22:30  altitude 32°\, azimuth 10
+ 6° ESE\n23:00  altitude 38°\, azimuth 103° ESE\n23:30  altitude 45°\, 
+ azimuth 100° E\n00:00  altitude 51°\, azimuth 96° E\n00:30  altitude 57
+ °\, azimuth 93° E\n\nTIDES (BOM prediction\, Sydney (Fort Denison))\nFor
+ t Denison is the nearest BOM standard port. Treat times as approximate for
+  this site.\nHigh water Sat 16:57  1.41 m\nLow water Sat 22:46  0.79 m\nAt
+  the best composition (22:18): about 0.80 m and falling.\nPredictions excl
+ ude swell\, wind setup and wave run up. Check BOM coastal waters and swell
+  forecasts on the day.\nSource table: https://www.bom.gov.au/ntc/IDO59001/
+ IDO59001_2027_NSW_TP007.pdf\n\nCAMERA POSITION\nThe Skillion\, Terrigal Ha
+ ven\, Terrigal NSW 2260\nCamera pin: https://www.google.com/maps/search/?a
+ pi=1&query=-33.45104\,151.45173\nFace ESE (azimuth 107°) at 22:18.\nFrom 
+ North Sydney Station: about 49 km in a straight line\, roughly 1 h 20 min 
+ by car without traffic (85 km by road).\n\nKIT AND STARTING SETTINGS (full
+  frame)\nFull frame ultra wide lens at 12 to 14 mm for single frames. A 35
+  mm f/1.4 lens for a sharper multi row panorama.\n12 mm f/2.8: ISO 3200\, 
+ up to 19 s. 14 mm: up to 16 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (N
+ PF rule).\nForeground: separate longer frames at ISO 800 to 1600\, or blue
+  hour frames from the same tripod position.\nSturdy tripod\, red head torc
+ h\, dew heater strap on the lens.\n\nFIELD NOTES\n- Access: free car park 
+ at Terrigal Haven by the boat ramp. Cross the oval\, then take the short s
+ teep path to the summit lookout above the pin.\n- The headland ends in she
+ er cliffs with no fence on parts of the top. Stay well back from the edge.
+ \n- Clear ocean horizon to the ESE. Terrigal town lights sit behind you.\n
+ \nVERIFY BEFORE YOU GO\nTPE Web (camera pin\, subject pin and time set): h
+ ttps://app.photoephemeris.com/?ll=-33.45104\,151.45173&center=-33.45104\,1
+ 51.45173&z=15&dt=2027-05-01T12%3A18%3A00.000Z\nPhotoPills: Planner > drop 
+ the pin at the camera coordinates > set the date and time above > Milky Wa
+ y layer. Use Night AR on site to confirm the core path.\nCheck cloud (BOM 
+ and Windy) and light pollution (lightpollutionmap.info) two days out.\n\nS
+ OURCES\nMoon phases: US Naval Observatory 2027 table (aa.usno.navy.mil).\n
+ Sun\, moon and core positions: computed with Skyfield and JPL DE421 for th
+ e camera pin.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m via
+  OpenTopoData.\nTide predictions: Bureau of Meteorology 2027 tide tables\,
+  Copyright Commonwealth of Australia 2026. Based on Bureau of Meteorology 
+ information that has been modified. The Bureau does not necessarily suppor
+ t or endorse\, or have any connection with\, this product\, and gives no w
+ arranty about the information. Full terms: page 4 of the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · The Skillion\, Terrigal 
+ · Core rising over the Skillion headland
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · The Skillion\, Terrigal 
+ · Core rising over the Skillion headland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270508@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270508T191800
+DTEND;TZID=Australia/Sydney:20270509T001800
+SUMMARY:Milky Way · Lake Lyell · Core rising above the water
+LOCATION:Lake Lyell Recreation Park shoreline\, Magpie Hollow Road\, Rydal 
+ NSW 2790
+GEO:-33.52379;150.07734
+URL:https://www.google.com/maps/search/?api=1&query=-33.52379,150.07734
+DESCRIPTION:WHAT: The core rising in the east south east above the eastern 
+ arm of Lake Lyell. From this shoreline the water runs 100 m to 600 m out t
+ oward the core. Calm nights give a reflection.\n\nWHEN (Sydney time)\nNigh
+ t of Sat 08 May into Sun 09 May 2027.\nShoot window: 20:03 to 00:18 (core 
+ between 8° and 60° high\, sky fully dark\, moon down).\nBest composition
+ : about 21:58\, core 30° high in the ESE.\nArrive by 19:18 to set up and 
+ focus.\nSunset 17:13 · astronomical dusk 18:38 · astronomical dawn 05:14
+  · sunrise 06:39\nMoon: new moon Thu 06 May 20:58. 6% lit and below the h
+ orizon during the window. Moonrise Sun 09:39 · Moonset Sat 18:17\n\nCORE 
+ POSITION\n20:30  altitude 13°\, azimuth 116° ESE\n21:00  altitude 19°\,
+  azimuth 113° ESE\n21:30  altitude 25°\, azimuth 110° ESE\n22:00  altit
+ ude 31°\, azimuth 106° ESE\n22:30  altitude 37°\, azimuth 103° ESE\n23
+ :00  altitude 43°\, azimuth 100° E\n23:30  altitude 49°\, azimuth 97° 
+ E\n00:00  altitude 55°\, azimuth 94° E\n\nCAMERA POSITION\nLake Lyell Re
+ creation Park shoreline\, Magpie Hollow Road\, Rydal NSW 2790\nCamera pin:
+  https://www.google.com/maps/search/?api=1&query=-33.52379\,150.07734\nFac
+ e ESE (azimuth 107°) at 21:58.\nFrom North Sydney Station: about 110 km i
+ n a straight line\, roughly 2 h 30 min by car without traffic (149 km by r
+ oad).\n\nKIT AND STARTING SETTINGS (full frame)\nFull frame ultra wide len
+ s at 12 to 14 mm for single frames. A 35 mm f/1.4 lens for a sharper multi
+  row panorama. Dark site option: a small refractor on a tracking mount for
+  the Lagoon and Trifid region near the core. A narrowband filter helps wit
+ h the emission nebulae.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 
+ 16 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (NPF rule).\nForeground: se
+ parate longer frames at ISO 800 to 1600\, or blue hour frames from the sam
+ e tripod position.\nSturdy tripod\, red head torch\, dew heater strap on t
+ he lens.\n\nFIELD NOTES\n- The park has powered and unpowered camp sites. 
+ Camping is the simplest way to be on the shore after dark.\n- Expect cold\
+ , damp air in May at 790 m. Use a dew heater on the lens.\n- Low hills acr
+ oss the lake sit about 3 degrees high\, so the core clears them early.\n\n
+ VERIFY BEFORE YOU GO\nTPE Web (camera pin\, subject pin and time set): htt
+ ps://app.photoephemeris.com/?ll=-33.52379\,150.07734&center=-33.52379\,150
+ .07734&z=15&dt=2027-05-08T11%3A58%3A00.000Z\nPhotoPills: Planner > drop th
+ e pin at the camera coordinates > set the date and time above > Milky Way 
+ layer. Use Night AR on site to confirm the core path.\nCheck cloud (BOM an
+ d Windy) and light pollution (lightpollutionmap.info) two days out.\n\nSOU
+ RCES\nMoon phases: US Naval Observatory 2027 table (aa.usno.navy.mil).\nSu
+ n\, moon and core positions: computed with Skyfield and JPL DE421 for the 
+ camera pin.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m via O
+ penTopoData.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Lake Lyell · Core rising
+  above the water
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Lake Lyell · Core rising
+  above the water
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270731@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270731T224700
+DTEND;TZID=Australia/Sydney:20270801T035200
+SUMMARY:Milky Way · Hampden Bridge · Core descending over the sandstone t
+ owers
+LOCATION:Riverside viewpoint east of Hampden Bridge\, Cullen Crescent\, Kan
+ garoo Valley NSW 2577
+GEO:-34.72736;150.52311
+URL:https://www.google.com/maps/search/?api=1&query=-34.72736,150.52311
+DESCRIPTION:WHAT: Winter core\, high and bright\, sinking toward the west s
+ outh west behind the castellated sandstone towers of Hampden Bridge. Rural
+  valley skies\, darker than the coast.\n\nWHEN (Sydney time)\nNight of Sat
+  31 Jul into Sun 01 Aug 2027.\nShoot window: 23:32 to 03:52 (core between 
+ 8° and 60° high\, sky fully dark\, moon down).\nBest composition: about 
+ 01:57\, core 30° high in the WSW.\nArrive by 22:47 to set up and focus.\n
+ Sunset 17:15 · astronomical dusk 18:42 · astronomical dawn 05:25 · sunr
+ ise 06:52\nMoon: new moon Mon 02 Aug 20:05. 5% lit and below the horizon d
+ uring the window. Moonrise Sun 05:47 · Moonset Sat 14:28\n\nCORE POSITION
+ \n00:00  altitude 53°\, azimuth 267° W\n00:30  altitude 47°\, azimuth 2
+ 63° W\n01:00  altitude 41°\, azimuth 260° W\n01:30  altitude 35°\, azi
+ muth 256° WSW\n02:00  altitude 29°\, azimuth 253° WSW\n02:30  altitude 
+ 23°\, azimuth 250° WSW\n03:00  altitude 18°\, azimuth 246° WSW\n03:30 
+  altitude 12°\, azimuth 243° WSW\n\nCAMERA POSITION\nRiverside viewpoint
+  east of Hampden Bridge\, Cullen Crescent\, Kangaroo Valley NSW 2577\nCame
+ ra pin: https://www.google.com/maps/search/?api=1&query=-34.72736\,150.523
+ 11\nSubject pin (Hampden Bridge): https://www.google.com/maps/search/?api=
+ 1&query=-34.72755\,150.52093\nHampden Bridge is 200 m away on bearing 264
+ ° (W). At 01:57 the core is 10 degrees left of it\, 30° up. To stack the
+  core straight above it\, move about 36 m to your right\, keeping the same
+  distance.\nFrom North Sydney Station: about 117 km in a straight line\, r
+ oughly 2 h 15 min by car without traffic (157 km by road).\n\nKIT AND STAR
+ TING SETTINGS (full frame)\nFull frame ultra wide lens at 12 to 14 mm for 
+ single frames. A 35 mm f/1.4 lens for a sharper multi row panorama. Dark s
+ ite option: a small refractor on a tracking mount for the Lagoon and Trifi
+ d region near the core. A narrowband filter helps with the emission nebula
+ e.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 16 s. 24 mm: up to 9 
+ s. 35 mm f/1.4: up to 5 s (NPF rule).\nForeground: separate longer frames 
+ at ISO 800 to 1600\, or blue hour frames from the same tripod position.\nS
+ turdy tripod\, red head torch\, dew heater strap on the lens.\n\nFIELD NOT
+ ES\n- Valley fog often forms on cold still nights. Check the forecast dew 
+ point.\n- The bridge carries traffic. Avoid headlights by timing exposures
+ \, or stack frames. Never set up or stop on the carriageway.\n- Terrain to
+  the west south west is only about 2 degrees high from here.\n\nVERIFY BEF
+ ORE YOU GO\nTPE Web (camera pin\, subject pin and time set): https://app.p
+ hotoephemeris.com/?ll=-34.72736\,150.52311&center=-34.72736\,150.52311&z=1
+ 5&dt=2027-07-31T15%3A57%3A00.000Z&sll=-34.72755\,150.52093&fovb=263.9&fovh
+ fov=104.10&fovvfov=81.20&fovd=200&fovo=l&fovov=1\nPhotoPills: Planner > dr
+ op the pin at the camera coordinates > set the date and time above > Milky
+  Way layer. Use Night AR on site to confirm the core path.\nCheck cloud (B
+ OM and Windy) and light pollution (lightpollutionmap.info) two days out.\n
+ \nSOURCES\nMoon phases: US Naval Observatory 2027 table (aa.usno.navy.mil)
+ .\nSun\, moon and core positions: computed with Skyfield and JPL DE421 for
+  the camera pin.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m 
+ via OpenTopoData.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Hampden Bridge · Core de
+ scending over the sandstone towers
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Hampden Bridge · Core de
+ scending over the sandstone towers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270828@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270828T205600
+DTEND;TZID=Australia/Sydney:20270829T015600
+SUMMARY:Milky Way · Hassans Walls Lookout · Core setting over the Hartley
+  Valley
+LOCATION:Hassans Walls Lookout\, Sir Joseph Cook Boardwalk\, Lithgow NSW 27
+ 90
+GEO:-33.51491;150.15092
+URL:https://www.google.com/maps/search/?api=1&query=-33.51491,150.15092
+DESCRIPTION:WHAT: The core sinking into the south west over the Hartley Val
+ ley from the highest lookout in the Blue Mountains region. Open horizon\, 
+ no terrain above zero degrees to the south west.\n\nWHEN (Sydney time)\nNi
+ ght of Sat 28 Aug into Sun 29 Aug 2027.\nShoot window: 21:41 to 01:56 (cor
+ e between 8° and 60° high\, sky fully dark\, moon down).\nBest compositi
+ on: about 00:06\, core 30° high in the WSW.\nArrive by 20:56 to set up an
+ d focus.\nSunset 17:38 · astronomical dusk 19:01 · astronomical dawn 04:
+ 59 · sunrise 06:22\nMoon: new moon Wed 01 Sep 03:41. 14% lit and below th
+ e horizon during the window. Moonrise Sun 04:23 · Moonset Sat 13:24\n\nCO
+ RE POSITION\n22:00  altitude 56°\, azimuth 267° W\n22:30  altitude 50°\
+ , azimuth 263° W\n23:00  altitude 43°\, azimuth 260° W\n23:30  altitude
+  37°\, azimuth 257° WSW\n00:00  altitude 31°\, azimuth 254° WSW\n00:30
+   altitude 25°\, azimuth 251° WSW\n01:00  altitude 19°\, azimuth 247° 
+ WSW\n01:30  altitude 14°\, azimuth 244° WSW\n\nCAMERA POSITION\nHassans 
+ Walls Lookout\, Sir Joseph Cook Boardwalk\, Lithgow NSW 2790\nCamera pin: 
+ https://www.google.com/maps/search/?api=1&query=-33.51491\,150.15092\nFace
+  WSW (azimuth 253°) at 00:06.\nFrom North Sydney Station: about 104 km in
+  a straight line\, roughly 2 h 20 min by car without traffic (142 km by ro
+ ad).\n\nKIT AND STARTING SETTINGS (full frame)\nFull frame ultra wide lens
+  at 12 to 14 mm for single frames. A 35 mm f/1.4 lens for a sharper multi 
+ row panorama. Dark site option: a small refractor on a tracking mount for 
+ the Lagoon and Trifid region near the core. A narrowband filter helps with
+  the emission nebulae.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 mm: up to 1
+ 6 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (NPF rule).\nForeground: sep
+ arate longer frames at ISO 800 to 1600\, or blue hour frames from the same
+  tripod position.\nSturdy tripod\, red head torch\, dew heater strap on th
+ e lens.\n\nFIELD NOTES\n- Cliff top boardwalk. Stay behind the rails.\n- C
+ heck road and reserve access after dark with Lithgow City Council.\n- Late
+  August at 1\,100 m is near freezing. Pack layers and a flask.\n\nVERIFY B
+ EFORE YOU GO\nTPE Web (camera pin\, subject pin and time set): https://app
+ .photoephemeris.com/?ll=-33.51491\,150.15092&center=-33.51491\,150.15092&z
+ =15&dt=2027-08-28T14%3A06%3A00.000Z\nPhotoPills: Planner > drop the pin at
+  the camera coordinates > set the date and time above > Milky Way layer. U
+ se Night AR on site to confirm the core path.\nCheck cloud (BOM and Windy)
+  and light pollution (lightpollutionmap.info) two days out.\n\nSOURCES\nMo
+ on phases: US Naval Observatory 2027 table (aa.usno.navy.mil).\nSun\, moon
+  and core positions: computed with Skyfield and JPL DE421 for the camera p
+ in.\nCoordinates: OpenStreetMap. Terrain horizons: SRTM 30 m via OpenTopoD
+ ata.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Hassans Walls Lookout · 
+ Core setting over the Hartley Valley
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Hassans Walls Lookout · 
+ Core setting over the Hartley Valley
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20270925@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20270925T190000
+DTEND;TZID=Australia/Sydney:20270926T000500
+SUMMARY:Milky Way · Pittwater\, Palm Beach · Core over Pittwater and Ku-r
+ ing-gai Chase
+LOCATION:Pittwater Park foreshore\, Palm Beach NSW 2108
+GEO:-33.59640;151.32002
+URL:https://www.google.com/maps/search/?api=1&query=-33.59640,151.32002
+DESCRIPTION:WHAT: The core over the dark bushland of Ku-ring-gai Chase acro
+ ss Pittwater\, with water in the foreground. The closest site to the city\
+ , but suburban glow sits low to the south west.\n\nWHEN (Sydney time)\nNig
+ ht of Sat 25 Sep into Sun 26 Sep 2027.\nShoot window: 19:45 to 00:05 (core
+  between 8° and 60° high\, sky fully dark\, moon down).\nBest compositio
+ n: about 22:10\, core 30° high in the WSW.\nArrive by 19:00 to set up and
+  focus.\nSunset 17:52 · astronomical dusk 19:15 · astronomical dawn 04:1
+ 6 · sunrise 05:39\nMoon: new moon Thu 30 Sep 12:36. 27% lit and below the
+  horizon during the window. Moonrise Sun 02:55 · Moonset Sat 12:15\n\nCOR
+ E POSITION\n20:00  altitude 57°\, azimuth 267° W\n20:30  altitude 51°\,
+  azimuth 264° W\n21:00  altitude 44°\, azimuth 261° W\n21:30  altitude 
+ 38°\, azimuth 257° WSW\n22:00  altitude 32°\, azimuth 254° WSW\n22:30 
+  altitude 26°\, azimuth 251° WSW\n23:00  altitude 20°\, azimuth 248° W
+ SW\n23:30  altitude 15°\, azimuth 245° WSW\n00:00  altitude 9°\, azimut
+ h 241° WSW\n\nTIDES (BOM prediction\, Sydney (Fort Denison))\nFort Deniso
+ n is the nearest BOM standard port. Treat times as approximate for this si
+ te.\nHigh water Sat 15:49  1.66 m\nLow water Sat 22:45  0.41 m\nAt the bes
+ t composition (22:10): about 0.43 m and falling.\nPredictions exclude swel
+ l\, wind setup and wave run up. Check BOM coastal waters and swell forecas
+ ts on the day.\nSource table: https://www.bom.gov.au/ntc/IDO59001/IDO59001
+ _2027_NSW_TP007.pdf\n\nCAMERA POSITION\nPittwater Park foreshore\, Palm Be
+ ach NSW 2108\nCamera pin: https://www.google.com/maps/search/?api=1&query=
+ -33.59640\,151.32002\nFace WSW (azimuth 253°) at 22:10.\nFrom North Sydne
+ y Station: about 29 km in a straight line\, roughly 50 min by car without 
+ traffic (40 km by road).\n\nKIT AND STARTING SETTINGS (full frame)\nFull f
+ rame ultra wide lens at 12 to 14 mm for single frames. A 35 mm f/1.4 lens 
+ for a sharper multi row panorama.\n12 mm f/2.8: ISO 3200\, up to 19 s. 14 
+ mm: up to 16 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 s (NPF rule).\nFore
+ ground: separate longer frames at ISO 800 to 1600\, or blue hour frames fr
+ om the same tripod position.\nSturdy tripod\, red head torch\, dew heater 
+ strap on the lens.\n\nFIELD NOTES\n- Calm water gives reflections. Moored 
+ boats make good foreground lights.\n- Ridge line across Pittwater sits abo
+ ut 2 degrees high.\n- Light pollution is moderate here. Stop shooting once
+  the core drops below about 12 degrees.\n- Stay on the public foreshore. K
+ eep off private jetties and moorings.\n\nVERIFY BEFORE YOU GO\nTPE Web (ca
+ mera pin\, subject pin and time set): https://app.photoephemeris.com/?ll=-
+ 33.59640\,151.32002&center=-33.59640\,151.32002&z=15&dt=2027-09-25T12%3A10
+ %3A00.000Z\nPhotoPills: Planner > drop the pin at the camera coordinates >
+  set the date and time above > Milky Way layer. Use Night AR on site to co
+ nfirm the core path.\nCheck cloud (BOM and Windy) and light pollution (lig
+ htpollutionmap.info) two days out.\n\nSOURCES\nMoon phases: US Naval Obser
+ vatory 2027 table (aa.usno.navy.mil).\nSun\, moon and core positions: comp
+ uted with Skyfield and JPL DE421 for the camera pin.\nCoordinates: OpenStr
+ eetMap. Terrain horizons: SRTM 30 m via OpenTopoData.\nTide predictions: B
+ ureau of Meteorology 2027 tide tables\, Copyright Commonwealth of Australi
+ a 2026. Based on Bureau of Meteorology information that has been modified.
+  The Bureau does not necessarily support or endorse\, or have any connecti
+ on with\, this product\, and gives no warranty about the information. Full
+  terms: page 4 of the source PDF.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Pittwater\, Palm Beach ·
+  Core over Pittwater and Ku-ring-gai Chase
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Pittwater\, Palm Beach ·
+  Core over Pittwater and Ku-ring-gai Chase
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milkyway2027-20271030@asterward
+DTSTAMP:20261104T042948Z
+DTSTART;TZID=Australia/Sydney:20271030T200900
+DTEND;TZID=Australia/Sydney:20271030T224900
+SUMMARY:Milky Way · Mount Blackheath Lookout · Last core of the season ov
+ er the Kanimbla Valley
+LOCATION:Mount Blackheath Lookout\, Mount Blackheath Road\, Blackheath NSW 
+ 2785
+GEO:-33.64173;150.24531
+URL:https://www.google.com/maps/search/?api=1&query=-33.64173,150.24531
+DESCRIPTION:WHAT: The final evening core of 2027\, low in the west south we
+ st over the Kanimbla Valley. A short window right after dark\, so be set u
+ p before astronomical dusk.\n\nWHEN (Sydney time)\nNight of Sat 30 Oct int
+ o Sun 31 Oct 2027.\nShoot window: 20:54 to 22:49 (core between 8° and 60
+ ° high\, sky fully dark\, moon down).\nBest composition: about 20:59\, co
+ re 30° high in the WSW.\nArrive by 20:09 to set up and focus.\nSunset 19:
+ 24 · astronomical dusk 20:54 · astronomical dawn 04:30 · sunrise 06:00\
+ nMoon: new moon Sat 30 Oct 00:36. 1% lit and below the horizon during the 
+ window. Moonrise Sun 06:36 · Moonset Sat 20:16\n\nCORE POSITION\n21:00  a
+ ltitude 30°\, azimuth 253° WSW\n21:30  altitude 24°\, azimuth 250° WSW
+ \n22:00  altitude 18°\, azimuth 247° WSW\n22:30  altitude 12°\, azimuth
+  243° WSW\n\nCAMERA POSITION\nMount Blackheath Lookout\, Mount Blackheath
+  Road\, Blackheath NSW 2785\nCamera pin: https://www.google.com/maps/searc
+ h/?api=1&query=-33.64173\,150.24531\nFace WSW (azimuth 253°) at 20:59.\nF
+ rom North Sydney Station: about 92 km in a straight line\, roughly 2 h 5 m
+ in by car without traffic (124 km by road).\n\nKIT AND STARTING SETTINGS (
+ full frame)\nFull frame ultra wide lens at 12 to 14 mm for single frames. 
+ A 35 mm f/1.4 lens for a sharper multi row panorama.\n12 mm f/2.8: ISO 320
+ 0\, up to 19 s. 14 mm: up to 16 s. 24 mm: up to 9 s. 35 mm f/1.4: up to 5 
+ s (NPF rule).\nForeground: separate longer frames at ISO 800 to 1600\, or 
+ blue hour frames from the same tripod position.\nSturdy tripod\, red head 
+ torch\, dew heater strap on the lens.\n\nFIELD NOTES\n- Hang gliding launc
+ h area on the cliff edge. Keep well back from the drop.\n- Distant ranges 
+ sit about 0.5 degrees high\, so the low core stays clear.\n- Window is abo
+ ut two hours. Shoot the foreground at blue hour first.\n\nVERIFY BEFORE YO
+ U GO\nTPE Web (camera pin\, subject pin and time set): https://app.photoep
+ hemeris.com/?ll=-33.64173\,150.24531&center=-33.64173\,150.24531&z=15&dt=2
+ 027-10-30T09%3A59%3A00.000Z\nPhotoPills: Planner > drop the pin at the cam
+ era coordinates > set the date and time above > Milky Way layer. Use Night
+  AR on site to confirm the core path.\nCheck cloud (BOM and Windy) and lig
+ ht pollution (lightpollutionmap.info) two days out.\n\nSOURCES\nMoon phase
+ s: US Naval Observatory 2027 table (aa.usno.navy.mil).\nSun\, moon and cor
+ e positions: computed with Skyfield and JPL DE421 for the camera pin.\nCoo
+ rdinates: OpenStreetMap. Terrain horizons: SRTM 30 m via OpenTopoData.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P2D
+DESCRIPTION:Check cloud and weather: Milky Way · Mount Blackheath Lookout 
+ · Last core of the season over the Kanimbla Valley
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Starts in about 3 hours: Milky Way · Mount Blackheath Lookout 
+ · Last core of the season over the Kanimbla Valley
+END:VALARM
+END:VEVENT
+END:VCALENDAR
